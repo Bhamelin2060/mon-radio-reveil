@@ -1,5 +1,5 @@
 /* OUKIEL C18 PRO 1600 x 720 pc*/
-:root{--Diam_Cadran:50vw;}  /* 800px*/
+:root{--Diam_Cadran:150vw;}  /* 800px*/
 body {
 
    height:100vh;  
@@ -41,8 +41,10 @@ flex-direction:row;
  
 
 width:Calc(var(--Diam_Cadran)*0.5);
-/*Calc(var(--Diam_Cadran)*0.1); */
+
 height:Calc(var(--Diam_Cadran)*0.5);
+
+
 border-radius:50%;
 flex-direction:column;
 padding:5px;
@@ -77,8 +79,8 @@ background-size: cover;
 #P_aiguille{
 position:absolute;
 top:Calc(var(--Diam_Cadran)*0.09); 
-left:calc(var(--Diam_Cadran)*0.255); 
-height:calc(var(--Diam_Cadran)*0.23);
+left:calc(var(--Diam_Cadran)*0.245); 
+height:calc(var(--Diam_Cadran)*0.24);
 width:27px;
 transform-origin:32% 68%;
 rotate:00deg;
@@ -518,7 +520,7 @@ justify-content: space-around;
 
 
 .heure_Alarm_j {
-  font-size: 3vw;
+  font-size: 2vw;
   width: 20px;
   padding: 0px;
   margin: 2px;
@@ -531,7 +533,7 @@ justify-content: space-around;
   background-color: rgb(158, 153, 153);
 }
 .heure_Alarm_j {
-  font-size: 3vw;
+  font-size: 2vw;
   width: 20px;
   padding: 0px;
   margin: 2px;
@@ -558,6 +560,7 @@ p{
  }
 
 @media (orientation: landscape)  {
+  :root{--Diam_Cadran:60vw;}  /* 800px*/
 #Champs_alarm{
 display:flex;
 flex-direction: row;
@@ -620,7 +623,7 @@ position:absolute;
 /*top:Calc(var(--Diam_Cadran)*0.35); 
 left:calc(var(--Diam_Cadran)*0.45); 
 height:calc(var(--Diam_Cadran)*0.18);*/
-width:27px;
+width:37px;
 /*transform-origin:50% 99%;*/
 rotate:00deg;
 background-image: url("../images_reveil/Grande_Aiguille_SNCF.png");
