@@ -13,10 +13,10 @@
  
 --taille_chapitre_v: var(--taille_min2); 
 --taille_chapitre_h: var(--taille_min2);
---larg_salarme_land: 40vw;
---haut_salarme_land: 60vh;
---larg_salarme_vert: 60vw;
---haut_salarme_vert: 60vw;
+--larg_salarme_land: 20vw;
+--long_salarme_land: 20vh;
+--larg_salarme_vert: 20vw;
+--long_salarme_vert: 20vh;
 
 }
 :root{--Diam_Cadran:var(0,6*--taille_cadran);} 
@@ -60,11 +60,10 @@ border:5px ridge #402040;
 background-color: rgb(41, 111, 137); 
  position:absolute;
   top: 20vh;
-    left: 20vw;
-    height:var(--haut_salarme_vert);
-    width:var(--larg_salarme_vert);
+    left: 15vw;
+    height: 60vh; 
+    width: 60vw;
     z-index: -1;
-   /*transform: scaleX(1.6);*/
 
 }
 
@@ -236,9 +235,9 @@ width:0.5*var(--taille_min);
 	display:flex;
 	flex-direction:column;
   margin: 0%;
-  height: 100%;
+  height: 80%;
   align-items: center;
-  flex-grow: 2;
+  flex-grow: 0.5;
 }
 
 */
@@ -255,7 +254,7 @@ width:0.5*var(--taille_min);
   color: white;
   font-family: "Roboto", "Arial", "sans-serif";
   font-weight: bold;
-  font-size: 13px;
+  font-size: 10px;
   box-shadow: 5px 5px 10px #cccccc;
   /*margin-top: 10px;
   margin-bottom: 10px;*/
@@ -282,15 +281,15 @@ width:0.5*var(--taille_min);
 .Bouton2 {
   background: linear-gradient(180deg, fuchsia, #9356DC 35%, #FF79DA 100%);
   margin: 2%;
-  height: 80px;
-  width: 200px;
+  height: 40px;
+  width: 100px;
   text-align: center;
   border-radius: 25px;
   border: none;
   color: white;
   font-family: "Roboto", "Arial", "sans-serif";
   font-weight: bold;
-  font-size: 45px;
+  font-size: 13px;
   box-shadow: 5px 5px 10px #cccccc;
   /*margin-top: 10px;
   margin-bottom: 10px;*/
@@ -312,15 +311,15 @@ width:0.5*var(--taille_min);
 .Bouton3 {
   background: linear-gradient(180deg, fuchsia, #9356DC 35%, #FF79DA 100%);
  
- height: 4vh;
-    width: 10vw;
+  height: 20px;
+  width: 100px;
   text-align: center;
   border-radius: 25px;
   border: none;
   color: white;
   font-family: "Roboto", "Arial", "sans-serif";
   font-weight: bold;
-  font-size: 30px;
+  font-size: 13px;
   box-shadow: 5px 5px 10px #cccccc;
   margin-right: 40px;
   cursor: pointer;
@@ -538,7 +537,7 @@ margin-top: 0px;
 margin-left: 20px;
  }
  .fa-volume-high{
-  font-size: 4vh;
+  font-size: 2vh;
   color:white;
  }
 
@@ -562,10 +561,9 @@ margin-left: 20px;
 
 .son_controle{
 display:flex;
-flex-direction: row; 
+flex-direction: column ;
 justify-content: space-around;
 align-items: center;
-flex-grow: 2;
 
 }
  .colonne_son{
@@ -669,7 +667,8 @@ background-image:c ;
    background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
-       /* overflow-y: scroll;*/
+	 
+	 /* overflow-y: scroll;*/
         overflow-y: scroll;
 } /* Fin css sommaire */
 
@@ -829,7 +828,7 @@ header {
 .Bouton1 {
   background: linear-gradient(180deg, fuchsia, #9356DC 35%, #FF79DA 100%);
   margin: 2%;
-  height: 2vh;
+  /*height: 2vh;*/
   width: 10vw; 
   text-align: center;
   border-radius: 25px;
@@ -948,7 +947,7 @@ padding: 10px;
   display:flex;
   flex-direction: column;
   width:100%;
-  height:100%;
+  height:50%;
 }   
 /* ------------gestion curseur -----------*/
 input {
@@ -1081,7 +1080,7 @@ margin:2px;
 
 }
 #RadioR{
-  font-size: 40px;
+  font-size: 2vw;
 }
 #RadioS{
   font-size: 40px;
@@ -1104,10 +1103,6 @@ margin:2px;
   height: 100%;
 }   
 
-.Bouton1{
-  height: 5vh;
-  width: 5vw; 
-}
 
 .list_R{   
         
@@ -1130,14 +1125,13 @@ margin:2px;
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
-	    flex-direction:row-reverse;
     }
 .Horloge{
  
 display: flex;
 align-items: center;
 height: 100%;
-width:100%;
+width:99%;
 
 
 } 
@@ -1147,13 +1141,14 @@ width:100%;
   width:100%;
   height:99%;
   justify-content: space-around;
+  overflow: scroll;
 }
 .Chapitre{
   margin-left: auto;
       height: var(--taille_min2);
     width:  var(--taille_min2);
     align-items: center;
-    
+   
 }
 
 .Banniere_Image {
@@ -1200,15 +1195,17 @@ width:100%;
   height:50%
 }
 #Salarme{
-
-  top: 10vh;
-    left: 20vw;
-    height:var(--haut_salarme_land); 
-    width: var(--larg_salarme_land);
+@media (orientation: landscape) {
+  #Salarme {
+    top: 10vh;
+    left: 10vw;
+    height: 50vh;
+    width: 60vw;
     z-index: -1;
-   /* transform: scaleX(0.9);*/
+    transform: scaleY(1);
 
+
+  }
 }
-
-
+}
   }
