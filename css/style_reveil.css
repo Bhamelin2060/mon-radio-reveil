@@ -63,7 +63,7 @@ scale:2;
 #G_aiguille{
 position:absolute;
 top:Calc(var(--Diam_Cadran)*( 0.06)); 
-left:calc(var(--Diam_Cadran)*(0.255)); 
+left:calc(var(--Diam_Cadran)*(0.25)); 
 height:calc(var(--Diam_Cadran)*(0.24));
 width:15px;
 transform-origin:50% 80%;
@@ -78,11 +78,11 @@ background-size: cover;
 /*-----------------Petite aiguille------------------------*/
 #P_aiguille{
 position:absolute;
-top:Calc(var(--Diam_Cadran)*0.09); 
+top:Calc(var(--Diam_Cadran)*0.12); 
 left:calc(var(--Diam_Cadran)*0.245); 
-height:calc(var(--Diam_Cadran)*0.24);
+height:calc(var(--Diam_Cadran)*0.13);
 width:27px;
-transform-origin:32% 68%;
+transform-origin:59% 99%;
 rotate:00deg;
 background-image: url("../images_reveil/Grande_Aiguille_SNCF.png");
 background-repeat: no-repeat;
@@ -95,7 +95,7 @@ background-size: cover;
 #Sec_aiguille{
  position:absolute;
 top:Calc(var(--Diam_Cadran)*0.09); 
-left:calc(var(--Diam_Cadran)*0.26); 
+left:calc(var(--Diam_Cadran)*0.25); 
 height:calc(var(--Diam_Cadran)*0.21);
 width:5px;
 transform-origin:50% 80%;
