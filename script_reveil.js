@@ -189,10 +189,10 @@ Durée_moins.addEventListener("click",(e)=>{
       Son.src = trackUrl_s;
          //  document.getElementById("Nom_Radio").innerText="Vous écoutez RMC";
             // On lit le track
-	    Durée_SLEEP.innerText= 100000;
+             Durée_SLEEP.innerText= 100000; // forcage de la durée d'ecoute
            ///// Son.src = trackUrl_s;
            initAudio (trackUrl_s)
-          
+           //Durée_SLEEP.innerText= 100000;
            //// Son.load()
           /////  Son.play();    
    })
@@ -418,7 +418,16 @@ document.getElementById("HeureActuelle").innerHTML = date.toLocaleTimeString();
   hh= date.getHours();       // heure actuelle
   mn= date.getMinutes();       // minuteactuelle
   ss= date.getSeconds();       // minuteactuelle
-//--------- mise a jout fond ecran -------------------
+// --------------partie de debug horloge-----------------       
+// hh= 8;       // heure actuelle
+// mn= 0;       // minuteactuelle
+// ss= 40;       // minuteactuelle
+
+
+
+  //--------- mise a jout fond ecran -------------------
+
+
   if(hh==23 || (hh>=0 && hh<7)){
  
   Fond_Montre.style.backgroundImage="url('Ciel_etoile.jpg')";
