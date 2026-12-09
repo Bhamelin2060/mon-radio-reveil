@@ -62,7 +62,7 @@ scale:2;
 /*-----------------Grange aiguille------------------------*/
 #G_aiguille{
 position:absolute;
-top:Calc(var(--Diam_Cadran)*( 0.06)); 
+top:Calc(var(--Diam_Cadran)*( 0.065)); 
 left:calc(var(--Diam_Cadran)*(0.25)); 
 height:calc(var(--Diam_Cadran)*(0.24));
 width:15px;
@@ -78,7 +78,7 @@ background-size: cover;
 /*-----------------Petite aiguille------------------------*/
 #P_aiguille{
 position:absolute;
-top:Calc(var(--Diam_Cadran)*0.12); 
+top:Calc(var(--Diam_Cadran)*0.125); 
 left:calc(var(--Diam_Cadran)*0.245); 
 height:calc(var(--Diam_Cadran)*0.13);
 width:27px;
@@ -94,7 +94,7 @@ background-size: cover;
 /*-----------------Trotteuse----------------------*/
 #Sec_aiguille{
  position:absolute;
-top:Calc(var(--Diam_Cadran)*0.09); 
+top:Calc(var(--Diam_Cadran)*0.088); 
 left:calc(var(--Diam_Cadran)*0.25); 
 height:calc(var(--Diam_Cadran)*0.21);
 width:5px;
@@ -553,7 +553,7 @@ p{
 }
 }
  .switch_alarm {   
-  width: 6vh;
+  width: 8vh;
   height: 80px;
   border-radius: 4vh;
   background-color: #940909;
